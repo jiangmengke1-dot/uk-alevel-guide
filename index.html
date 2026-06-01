@@ -1,0 +1,1642 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>英国本科升学整体概况 | A-Level 国际高中学生指南</title>
+    <style>
+      :root {
+        --ink: #15202b;
+        --muted: #607083;
+        --line: #d9e2ec;
+        --paper: #f7fafc;
+        --white: #ffffff;
+        --navy: #19324d;
+        --teal: #0f766e;
+        --red: #b42318;
+        --gold: #b7791f;
+        --blue: #2563eb;
+        --green: #2f855a;
+        --shadow: 0 18px 45px rgba(21, 32, 43, 0.12);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        color: var(--ink);
+        background: var(--paper);
+        font-family: "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
+        line-height: 1.65;
+      }
+
+      img {
+        display: block;
+        width: 100%;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      .topbar {
+        position: sticky;
+        top: 0;
+        z-index: 10;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+        background: rgba(25, 50, 77, 0.92);
+        color: var(--white);
+        backdrop-filter: blur(14px);
+      }
+
+      .nav {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+        max-width: 1180px;
+        margin: 0 auto;
+        padding: 14px 22px;
+      }
+
+      .brand {
+        font-size: 15px;
+        font-weight: 800;
+        letter-spacing: 0;
+        white-space: nowrap;
+      }
+
+      .nav-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        justify-content: flex-end;
+      }
+
+      .nav-links a {
+        border-radius: 6px;
+        padding: 7px 10px;
+        color: rgba(255, 255, 255, 0.86);
+        font-size: 14px;
+      }
+
+      .nav-links a:hover {
+        background: rgba(255, 255, 255, 0.12);
+        color: var(--white);
+      }
+
+      .nav-links a.active {
+        background: rgba(255, 255, 255, 0.18);
+        color: var(--white);
+      }
+
+      .hero {
+        min-height: 680px;
+        display: grid;
+        align-items: end;
+        position: relative;
+        overflow: hidden;
+        color: var(--white);
+        background:
+          linear-gradient(90deg, rgba(10, 22, 38, 0.82) 0%, rgba(10, 22, 38, 0.62) 48%, rgba(10, 22, 38, 0.36) 100%),
+          url("https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1800&q=82") center / cover;
+      }
+
+      .hero-inner {
+        width: 100%;
+        max-width: 1180px;
+        margin: 0 auto;
+        padding: 104px 22px 70px;
+      }
+
+      .eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        border: 1px solid rgba(255, 255, 255, 0.34);
+        border-radius: 6px;
+        padding: 7px 10px;
+        background: rgba(255, 255, 255, 0.12);
+        font-size: 14px;
+        font-weight: 700;
+      }
+
+      .hero h1 {
+        max-width: 860px;
+        margin: 24px 0 18px;
+        font-size: clamp(42px, 7vw, 76px);
+        line-height: 1.05;
+        letter-spacing: 0;
+      }
+
+      .hero p {
+        max-width: 760px;
+        margin: 0;
+        color: rgba(255, 255, 255, 0.88);
+        font-size: clamp(17px, 2vw, 22px);
+      }
+
+      .hero-stats {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 14px;
+        max-width: 920px;
+        margin-top: 38px;
+      }
+
+      .stat {
+        min-height: 108px;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        border-radius: 8px;
+        padding: 16px;
+        background: rgba(255, 255, 255, 0.12);
+        backdrop-filter: blur(10px);
+      }
+
+      .stat strong {
+        display: block;
+        font-size: 30px;
+        line-height: 1.1;
+      }
+
+      .stat span {
+        color: rgba(255, 255, 255, 0.8);
+        font-size: 13px;
+      }
+
+      main {
+        max-width: 1180px;
+        margin: 0 auto;
+        padding: 42px 22px 80px;
+      }
+
+      section {
+        scroll-margin-top: 78px;
+      }
+
+      .page-section[hidden] {
+        display: none;
+      }
+
+      .section-head {
+        display: grid;
+        grid-template-columns: minmax(0, 0.8fr) minmax(280px, 1fr);
+        gap: 32px;
+        align-items: end;
+        margin: 36px 0 22px;
+      }
+
+      .section-head h2 {
+        margin: 0;
+        color: var(--navy);
+        font-size: clamp(28px, 4vw, 44px);
+        line-height: 1.15;
+        letter-spacing: 0;
+      }
+
+      .section-head p {
+        margin: 0;
+        color: var(--muted);
+      }
+
+      .overview-grid {
+        display: grid;
+        grid-template-columns: 1.08fr 0.92fr;
+        gap: 18px;
+      }
+
+      .panel,
+      .timeline,
+      .advice-box,
+      .tier-card,
+      .source-box {
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--white);
+        box-shadow: 0 12px 28px rgba(21, 32, 43, 0.06);
+      }
+
+      .panel {
+        padding: 22px;
+      }
+
+      .panel h3,
+      .timeline h3,
+      .advice-box h3 {
+        margin: 0 0 12px;
+        color: var(--navy);
+        font-size: 21px;
+        line-height: 1.3;
+      }
+
+      .path-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        margin-top: 18px;
+      }
+
+      .path-item {
+        border-left: 4px solid var(--teal);
+        border-radius: 6px;
+        padding: 12px 14px;
+        background: #eef7f6;
+      }
+
+      .path-item strong {
+        display: block;
+        margin-bottom: 4px;
+      }
+
+      .path-item span {
+        color: var(--muted);
+        font-size: 14px;
+      }
+
+      .timeline {
+        padding: 22px;
+      }
+
+      .steps {
+        display: grid;
+        gap: 12px;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .steps li {
+        display: grid;
+        grid-template-columns: 94px minmax(0, 1fr);
+        gap: 12px;
+        align-items: start;
+        border-bottom: 1px solid #e8eef5;
+        padding-bottom: 12px;
+      }
+
+      .steps li:last-child {
+        border-bottom: 0;
+        padding-bottom: 0;
+      }
+
+      .date {
+        display: inline-flex;
+        justify-content: center;
+        border-radius: 6px;
+        padding: 5px 8px;
+        background: #edf2ff;
+        color: #1d4ed8;
+        font-size: 13px;
+        font-weight: 800;
+      }
+
+      .steps strong {
+        display: block;
+        margin-bottom: 2px;
+      }
+
+      .steps span {
+        color: var(--muted);
+        font-size: 14px;
+      }
+
+      .tier-grid {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 14px;
+      }
+
+      .tier-card {
+        overflow: hidden;
+      }
+
+      .tier-card img {
+        height: 134px;
+        object-fit: cover;
+      }
+
+      .tier-body {
+        padding: 16px;
+      }
+
+      .tier-label {
+        display: inline-flex;
+        border-radius: 6px;
+        padding: 4px 8px;
+        color: var(--white);
+        background: var(--navy);
+        font-size: 12px;
+        font-weight: 800;
+      }
+
+      .tier-card h3 {
+        min-height: 56px;
+        margin: 12px 0 8px;
+        color: var(--navy);
+        font-size: 20px;
+        line-height: 1.3;
+      }
+
+      .tier-card p {
+        margin: 0;
+        color: var(--muted);
+        font-size: 14px;
+      }
+
+      .filter-bar {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin: 0 0 18px;
+      }
+
+      .filter-button {
+        min-height: 40px;
+        border: 1px solid var(--line);
+        border-radius: 7px;
+        padding: 8px 13px;
+        background: var(--white);
+        color: var(--navy);
+        font: inherit;
+        font-size: 14px;
+        font-weight: 800;
+        cursor: pointer;
+      }
+
+      .filter-button:hover,
+      .filter-button.active {
+        border-color: var(--navy);
+        background: var(--navy);
+        color: var(--white);
+      }
+
+      .university-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 18px;
+      }
+
+      .uni-card {
+        display: flex;
+        min-height: 100%;
+        overflow: hidden;
+        flex-direction: column;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--white);
+        box-shadow: var(--shadow);
+      }
+
+      .uni-image {
+        position: relative;
+        height: 178px;
+        overflow: hidden;
+        background: #d9e2ec;
+      }
+
+      .uni-image img {
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.35s ease;
+      }
+
+      .uni-card:hover .uni-image img {
+        transform: scale(1.04);
+      }
+
+      .rank-pill {
+        position: absolute;
+        top: 12px;
+        left: 12px;
+        border-radius: 6px;
+        padding: 6px 9px;
+        background: rgba(10, 22, 38, 0.84);
+        color: var(--white);
+        font-size: 13px;
+        font-weight: 800;
+      }
+
+      .uni-body {
+        display: flex;
+        flex: 1;
+        flex-direction: column;
+        padding: 18px;
+      }
+
+      .uni-meta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-bottom: 10px;
+      }
+
+      .tag {
+        border-radius: 6px;
+        padding: 4px 8px;
+        background: #eef2f7;
+        color: #334e68;
+        font-size: 12px;
+        font-weight: 800;
+      }
+
+      .tag.top {
+        background: #fff4e5;
+        color: #9a5b00;
+      }
+
+      .tag.alert {
+        background: #fee4e2;
+        color: var(--red);
+      }
+
+      .uni-card h3 {
+        margin: 0 0 8px;
+        color: var(--navy);
+        font-size: 22px;
+        line-height: 1.28;
+      }
+
+      .uni-card p {
+        margin: 0 0 12px;
+        color: var(--muted);
+        font-size: 14px;
+      }
+
+      .info-list {
+        display: grid;
+        gap: 10px;
+        margin-top: auto;
+      }
+
+      .info-row {
+        border-top: 1px solid #e8eef5;
+        padding-top: 10px;
+      }
+
+      .info-row strong {
+        display: block;
+        margin-bottom: 3px;
+        color: var(--navy);
+        font-size: 13px;
+      }
+
+      .info-row span {
+        color: var(--muted);
+        font-size: 14px;
+      }
+
+      .card-action {
+        margin-top: auto;
+        border: 0;
+        border-radius: 7px;
+        padding: 10px 12px;
+        background: var(--navy);
+        color: var(--white);
+        font: inherit;
+        font-size: 14px;
+        font-weight: 800;
+        cursor: pointer;
+      }
+
+      .card-action:hover {
+        background: #0f2438;
+      }
+
+      .detail-page[hidden] {
+        display: none;
+      }
+
+      .detail-page {
+        margin-top: 28px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--white);
+        box-shadow: var(--shadow);
+        overflow: hidden;
+      }
+
+      .detail-hero {
+        display: grid;
+        grid-template-columns: 0.95fr 1.05fr;
+        gap: 0;
+        min-height: 300px;
+      }
+
+      .detail-hero img {
+        height: 100%;
+        min-height: 300px;
+        object-fit: cover;
+      }
+
+      .detail-intro {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: 28px;
+      }
+
+      .detail-intro h3 {
+        margin: 14px 0 12px;
+        color: var(--navy);
+        font-size: clamp(30px, 4vw, 48px);
+        line-height: 1.15;
+        letter-spacing: 0;
+      }
+
+      .detail-intro p {
+        margin: 0;
+        color: var(--muted);
+      }
+
+      .detail-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 20px;
+      }
+
+      .ghost-button {
+        border: 1px solid var(--line);
+        border-radius: 7px;
+        padding: 9px 12px;
+        background: var(--white);
+        color: var(--navy);
+        font: inherit;
+        font-size: 14px;
+        font-weight: 800;
+        cursor: pointer;
+      }
+
+      .ghost-button:hover {
+        border-color: var(--navy);
+      }
+
+      .detail-content {
+        padding: 26px;
+      }
+
+      .detail-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 16px;
+        margin-bottom: 22px;
+      }
+
+      .detail-card {
+        border: 1px solid #e8eef5;
+        border-radius: 8px;
+        padding: 16px;
+        background: #fbfdff;
+      }
+
+      .detail-card h4,
+      .exam-block h4 {
+        margin: 0 0 8px;
+        color: var(--navy);
+        font-size: 18px;
+        line-height: 1.3;
+      }
+
+      .detail-card p,
+      .exam-block p {
+        margin: 0;
+        color: var(--muted);
+        font-size: 14px;
+      }
+
+      .exam-block {
+        margin-top: 20px;
+      }
+
+      .exam-table {
+        width: 100%;
+        border-collapse: collapse;
+        overflow: hidden;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--white);
+      }
+
+      .exam-table th,
+      .exam-table td {
+        border-bottom: 1px solid #e8eef5;
+        padding: 13px 14px;
+        text-align: left;
+        vertical-align: top;
+      }
+
+      .exam-table th {
+        background: #edf2f7;
+        color: var(--navy);
+        font-size: 13px;
+      }
+
+      .exam-table td {
+        color: var(--muted);
+        font-size: 14px;
+      }
+
+      .exam-table tr:last-child td {
+        border-bottom: 0;
+      }
+
+      .exam-table strong {
+        color: var(--ink);
+      }
+
+      .mini-note {
+        margin-top: 14px;
+        border-left: 4px solid var(--gold);
+        border-radius: 6px;
+        padding: 12px 14px;
+        background: #fff8e8;
+        color: #704b12;
+        font-size: 13px;
+      }
+
+      .advice-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 16px;
+      }
+
+      .advice-box {
+        padding: 20px;
+      }
+
+      .advice-box ul {
+        margin: 0;
+        padding-left: 18px;
+        color: var(--muted);
+      }
+
+      .advice-box li + li {
+        margin-top: 8px;
+      }
+
+      .subject-table {
+        width: 100%;
+        overflow: hidden;
+        border-collapse: collapse;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--white);
+        box-shadow: 0 12px 28px rgba(21, 32, 43, 0.06);
+      }
+
+      .subject-table th,
+      .subject-table td {
+        border-bottom: 1px solid #e8eef5;
+        padding: 14px 16px;
+        text-align: left;
+        vertical-align: top;
+      }
+
+      .subject-table th {
+        background: var(--navy);
+        color: var(--white);
+        font-size: 14px;
+      }
+
+      .subject-table tr:last-child td {
+        border-bottom: 0;
+      }
+
+      .subject-table td {
+        color: var(--muted);
+        font-size: 14px;
+      }
+
+      .subject-table strong {
+        color: var(--ink);
+      }
+
+      .source-box {
+        margin-top: 34px;
+        padding: 18px 20px;
+        color: var(--muted);
+        font-size: 13px;
+      }
+
+      .source-box strong {
+        color: var(--navy);
+      }
+
+      footer {
+        border-top: 1px solid var(--line);
+        background: #102235;
+        color: rgba(255, 255, 255, 0.78);
+      }
+
+      .footer-inner {
+        max-width: 1180px;
+        margin: 0 auto;
+        padding: 26px 22px;
+        font-size: 13px;
+      }
+
+      @media (max-width: 980px) {
+        .hero {
+          min-height: 620px;
+        }
+
+        .hero-stats,
+        .tier-grid,
+        .university-grid,
+        .advice-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .section-head,
+        .overview-grid,
+        .detail-hero {
+          grid-template-columns: 1fr;
+        }
+
+        .detail-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      @media (max-width: 680px) {
+        .nav {
+          align-items: flex-start;
+          flex-direction: column;
+          gap: 10px;
+        }
+
+        .nav-links {
+          justify-content: flex-start;
+        }
+
+        .hero {
+          min-height: 700px;
+        }
+
+        .hero-inner {
+          padding-top: 86px;
+        }
+
+        .hero-stats,
+        .path-grid,
+        .tier-grid,
+        .university-grid,
+        .advice-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .steps li {
+          grid-template-columns: 1fr;
+        }
+
+        .subject-table {
+          display: block;
+          overflow-x: auto;
+        }
+
+        .exam-table {
+          display: block;
+          overflow-x: auto;
+        }
+
+        .subject-table th,
+        .subject-table td,
+        .exam-table th,
+        .exam-table td {
+          min-width: 160px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="topbar">
+      <nav class="nav" aria-label="主导航">
+        <a class="brand" href="#overview" data-page-link="overview">UK Undergraduate Guide</a>
+        <div class="nav-links">
+          <a class="active" href="#overview" data-page-link="overview">申请概况</a>
+          <a href="#tiers" data-page-link="tiers">QS分层</a>
+          <a href="#universities" data-page-link="universities">大学清单</a>
+          <a href="#strategy" data-page-link="strategy">申请建议</a>
+        </div>
+      </nav>
+    </header>
+
+    <section class="hero" id="top">
+      <div class="hero-inner">
+        <span class="eyebrow">A-Level 国际高中学生版</span>
+        <h1>英国本科升学整体概况</h1>
+        <p>以 QS World University Rankings 2026 为主线，梳理英国本科申请路径、院校层次、优势专业与典型 A-Level 要求，帮助学生建立清晰的选校梯度。</p>
+        <div class="hero-stats" aria-label="网页内容概览">
+          <div class="stat">
+            <strong>25</strong>
+            <span>所英国代表性大学</span>
+          </div>
+          <div class="stat">
+            <strong>4</strong>
+            <span>个QS排名层次</span>
+          </div>
+          <div class="stat">
+            <strong>5</strong>
+            <span>个UCAS申请名额</span>
+          </div>
+          <div class="stat">
+            <strong>3</strong>
+            <span>门A-Level为常见核心组合</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <main>
+      <section class="page-section" id="overview">
+        <div class="section-head">
+          <h2>申请概况</h2>
+          <p>英国本科录取强调专业匹配度、A-Level 科目组合、学术潜力和申请材料的一致性。对国际高中学生来说，越早锁定专业方向，越容易形成有竞争力的课程、竞赛、阅读和项目经历。</p>
+        </div>
+
+        <div class="overview-grid">
+          <div class="panel">
+            <h3>英国本科申请路径</h3>
+            <p>大多数学生通过 UCAS 递交申请，本科通常可申请 5 个志愿。Oxford、Cambridge 通常只能二选一；医学、牙医、兽医等专业志愿数量和截止日期更特殊。</p>
+            <div class="path-grid">
+              <div class="path-item">
+                <strong>A-Level成绩</strong>
+                <span>常见 offer 从 A*A*A 到 BBB 不等，顶尖与热门专业通常要求更高。</span>
+              </div>
+              <div class="path-item">
+                <strong>科目组合</strong>
+                <span>工程、计算机、经济、医学等专业会指定数学、进阶数学、物理、化学或生物。</span>
+              </div>
+              <div class="path-item">
+                <strong>文书与推荐信</strong>
+                <span>个人陈述应围绕专业兴趣、学术阅读、实践经历和未来方向展开。</span>
+              </div>
+              <div class="path-item">
+                <strong>附加考核</strong>
+                <span>牛剑、医学、法律、部分经济和工程专业可能需要笔试、作品集或面试。</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline">
+            <h3>关键时间轴</h3>
+            <ul class="steps">
+              <li>
+                <span class="date">Year 12</span>
+                <div>
+                  <strong>确定专业方向</strong>
+                  <span>完成初步选校、科目匹配检查、学术阅读和活动规划。</span>
+                </div>
+              </li>
+              <li>
+                <span class="date">6-9月</span>
+                <div>
+                  <strong>准备材料</strong>
+                  <span>打磨个人陈述，整理推荐信素材，报名所需笔试或语言考试。</span>
+                </div>
+              </li>
+              <li>
+                <span class="date">10月</span>
+                <div>
+                  <strong>早截止申请</strong>
+                  <span>Oxford、Cambridge、医学、牙医、兽医等通常执行更早 UCAS 截止。</span>
+                </div>
+              </li>
+              <li>
+                <span class="date">1月</span>
+                <div>
+                  <strong>常规申请截止</strong>
+                  <span>大多数英国本科专业在 UCAS equal consideration deadline 前提交。</span>
+                </div>
+              </li>
+              <li>
+                <span class="date">5-8月</span>
+                <div>
+                  <strong>确认录取</strong>
+                  <span>选择 firm/insurance，等待最终成绩，满足条件后换取无条件录取。</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="page-section" id="tiers" hidden>
+        <div class="section-head">
+          <h2>QS排名分层</h2>
+          <p>排名不是唯一标准，但能帮助学生建立申请梯度。实际选校还要结合专业排名、课程结构、城市环境、就业路径和个人成绩稳定性。</p>
+        </div>
+
+        <div class="tier-grid">
+          <article class="tier-card">
+            <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=900&q=80" alt="英国大学学生在校园中交流">
+            <div class="tier-body">
+              <span class="tier-label">QS Top 10</span>
+              <h3>冲刺顶尖</h3>
+              <p>适合成绩接近 A*A*A 或以上、专业探索深入、笔试面试准备充分的学生。</p>
+            </div>
+          </article>
+          <article class="tier-card">
+            <img src="https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?auto=format&fit=crop&w=900&q=80" alt="英国大学图书馆与学习空间">
+            <div class="tier-body">
+              <span class="tier-label">QS 31-100</span>
+              <h3>高竞争名校</h3>
+              <p>英国本科申请主战场，专业覆盖广，雇主认可度强，热门专业竞争明显。</p>
+            </div>
+          </article>
+          <article class="tier-card">
+            <img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=900&q=80" alt="现代大学建筑与校园步道">
+            <div class="tier-body">
+              <span class="tier-label">QS 100-200</span>
+              <h3>稳健强校</h3>
+              <p>适合需要兼顾综合排名、专业质量和录取把握度的学生。</p>
+            </div>
+          </article>
+          <article class="tier-card">
+            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=900&q=80" alt="学生在课堂中使用电脑学习">
+            <div class="tier-body">
+              <span class="tier-label">QS 200-300</span>
+              <h3>专业导向型强校</h3>
+              <p>部分学校在工程、体育、商科、传媒、设计等领域有鲜明优势。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="page-section" id="universities" hidden>
+        <div class="section-head">
+          <h2>大学清单</h2>
+          <p>以下 A-Level 要求为常见区间，具体录取条件会因专业、学院、科目组合、语言成绩和申请年份变化。医学、法律、经济、工程、计算机等高竞争专业需单独核对官网。</p>
+        </div>
+
+        <div class="filter-bar" aria-label="大学层次筛选">
+          <button class="filter-button active" type="button" data-filter="all">全部大学</button>
+          <button class="filter-button" type="button" data-filter="top10">QS Top 10</button>
+          <button class="filter-button" type="button" data-filter="top100">QS 31-100</button>
+          <button class="filter-button" type="button" data-filter="top200">QS 100-200</button>
+          <button class="filter-button" type="button" data-filter="top300">QS 200-300</button>
+        </div>
+
+        <div class="university-grid" id="universityGrid" aria-live="polite"></div>
+
+        <section class="detail-page" id="universityDetail" hidden aria-live="polite"></section>
+      </section>
+
+      <section class="page-section" id="strategy" hidden>
+        <div class="section-head">
+          <h2>申请建议</h2>
+          <p>对 A-Level 学生来说，成功申请不是简单堆叠名校，而是让成绩、科目、专业方向、文书素材和志愿梯度互相支持。</p>
+        </div>
+
+        <div class="advice-grid">
+          <article class="advice-box">
+            <h3>选校梯度</h3>
+            <ul>
+              <li>5 个 UCAS 志愿建议覆盖冲刺、主申和保底。</li>
+              <li>冲刺校可放 1-2 所，主申校 2-3 所，保底校至少 1 所。</li>
+              <li>不要只按 QS 排名排序，同专业课程结构差异很大。</li>
+            </ul>
+          </article>
+          <article class="advice-box">
+            <h3>专业匹配</h3>
+            <ul>
+              <li>工程、物理、计算机、经济等数学密集专业，顶尖院校常把数学或进阶数学作为关键筛选条件。</li>
+              <li>医学、牙医、兽医、生物医学等方向通常要求化学，并常要求生物、数学或物理中的第二科学科。</li>
+              <li>法律、建筑、艺术设计、医学等方向除成绩外，还可能出现 LNAT、UCAT、作品集、面试或情景判断考核。</li>
+              <li>同一专业在不同层级院校要求不同：QS 前列院校更常见 A*、指定科目和附加考试；稳妥梯度学校更重视满足专业先修科目。</li>
+            </ul>
+          </article>
+          <article class="advice-box">
+            <h3>材料准备</h3>
+            <ul>
+              <li>个人陈述要证明长期专业兴趣，而不是泛泛罗列活动。</li>
+              <li>推荐信应支持学术能力、课堂表现和专业潜力。</li>
+              <li>有笔试或面试的专业，应提前 3-6 个月系统准备。</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="section-head">
+          <h2>常见科目组合</h2>
+          <p>下面是国际高中学生选课时常见的方向参考，实际仍需以目标专业页面为准。</p>
+        </div>
+
+        <table class="subject-table">
+          <thead>
+            <tr>
+              <th>申请方向</th>
+              <th>常见必选 / 强烈建议 A-Level 科目</th>
+              <th>2026/2027 申请季常见附加要求</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>工程 / 航空航天 / 电子电气</strong></td>
+              <td>数学通常必选，物理通常必选；顶尖理工院校常强烈建议或要求进阶数学。</td>
+              <td>Cambridge、Imperial、Oxford 等理工方向可能使用 ESAT、面试或学院考核；不同专业模块要求需逐项核对。</td>
+            </tr>
+            <tr>
+              <td><strong>计算机 / 数据科学 / 人工智能</strong></td>
+              <td>数学通常必选；Imperial、Cambridge、Oxford 等高竞争项目常看重进阶数学。</td>
+              <td>部分顶尖项目使用 TMUA 或校内/学院考核；项目名称相近但考试要求可能不同。</td>
+            </tr>
+            <tr>
+              <td><strong>经济 / 金融 / 数学统计</strong></td>
+              <td>数学通常必选；进阶数学对 LSE、Warwick、Cambridge、Oxford 等高竞争课程很有帮助。</td>
+              <td>部分数学或经济课程可能使用 TMUA、TARA 或校内筛选；文书需体现定量能力和专业阅读。</td>
+            </tr>
+            <tr>
+              <td><strong>医学 / 牙医 / 兽医</strong></td>
+              <td>化学通常必选；生物、数学或物理常作为第二科学科，顶尖或医学类课程要求更严格。</td>
+              <td>医学和牙医常见 UCAT；兽医常见面试、工作经验或情景判断任务；UCAS 截止通常更早。</td>
+            </tr>
+            <tr>
+              <td><strong>法律 / PPE / 国际关系 / 社科</strong></td>
+              <td>多数法律和社科不固定 A-Level 科目；历史、政治、经济、英语文学、数学等可形成学术支撑。</td>
+              <td>Oxford、Cambridge、UCL、KCL、LSE、Durham、Bristol、Glasgow、Nottingham 等法律项目常见 LNAT。</td>
+            </tr>
+            <tr>
+              <td><strong>建筑 / 艺术设计 / 传媒</strong></td>
+              <td>建筑常欢迎艺术、数学、物理或设计类背景；艺术设计更看重作品集；传媒多不固定科目。</td>
+              <td>建筑、艺术设计通常需要作品集或创作过程材料；传媒和人文社科更重视写作、阅读和案例分析。</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="source-box">
+          <strong>信息说明：</strong>QS 排名参考 QS World University Rankings 2026；申请流程参考 UCAS 与英国本科申请通用规则；院校要求按本科课程官网常见 A-Level 区间整理；二级详情页的附加笔试信息优先来自用户提供的《2026英国大学附加笔试_update.numbers》。最终录取要求、语言要求、笔试面试安排和截止日期必须以目标大学目标专业官网为准。
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-inner">
+        面向 A-Level 国际高中学生的英国本科选校概览。排名和要求会随年份调整，申请前请再次核对 UCAS 与大学官网。
+      </div>
+    </footer>
+
+    <script>
+      const universities = [
+        {
+          name: "Imperial College London",
+          qsRank: "2",
+          tier: "top10",
+          city: "London",
+          traits: "理工、医学和商科高度聚焦，科研强度高，伦敦产业资源密集，适合理科能力强且目标明确的学生。",
+          strongSubjects: "工程、计算机、数据科学、医学、生命科学、商科分析。",
+          alevelRange: "A*A*A-AAA",
+          notes: "多数热门专业要求数学，工程和计算机常建议或要求进阶数学；部分专业有笔试或面试。",
+          image: "https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          name: "University of Oxford",
+          qsRank: "4",
+          tier: "top10",
+          city: "Oxford",
+          traits: "学院制与导师制鲜明，课程学术深度极高，重视阅读、思辨、笔试和面试表现。",
+          strongSubjects: "PPE、法律、医学、数学、计算机、历史、英语文学、自然科学相关方向。",
+          alevelRange: "A*A*A-AAA",
+          notes: "多数专业需要入学笔试或书面作品；申请截止通常早于常规 UCAS。",
+          image: "https://images.unsplash.com/photo-1580537659466-0a9bfa916a54?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          name: "University of Cambridge",
+          qsRank: "6",
+          tier: "top10",
+          city: "Cambridge",
+          traits: "学院制、督导制和高度学术化课程并重，适合基础扎实、逻辑能力强、愿意深度钻研的学生。",
+          strongSubjects: "自然科学、工程、数学、计算机、经济、医学、人文社科。",
+          alevelRange: "A*A*A-A*AA",
+          notes: "数学、工程和自然科学方向常高度看重数学与进阶数学；多数专业有面试或附加考核。",
+          image: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 500'%3E%3Crect width='900' height='500' fill='%23c9dded'/%3E%3Crect y='355' width='900' height='145' fill='%234f7b63'/%3E%3Cpath d='M0 320h900v55H0z' fill='%238db5d4'/%3E%3Cpath d='M110 350h680v35H110z' fill='%23775536'/%3E%3Cpath d='M150 165h600v190H150z' fill='%23d8c39d'/%3E%3Cpath d='M190 120h90v235h-90zM620 120h90v235h-90z' fill='%23c7ad82'/%3E%3Cpath d='M205 90h60v45h-60zM635 90h60v45h-60z' fill='%23b59668'/%3E%3Cpath d='M225 55h20v45h-20zM655 55h20v45h-20z' fill='%23876543'/%3E%3Cpath d='M330 110h240v245H330z' fill='%23e4d0a9'/%3E%3Cpath d='M315 110l135-85 135 85z' fill='%23876543'/%3E%3Cpath d='M168 155h564' stroke='%23876543' stroke-width='12'/%3E%3Cpath d='M360 175h38v72h-38zM431 175h38v72h-38zM502 175h38v72h-38zM220 180h35v70h-35zM645 180h35v70h-35z' fill='%23527490'/%3E%3Cpath d='M362 175q17-35 34 0M433 175q17-35 34 0M504 175q17-35 34 0M222 180q16-30 32 0M647 180q16-30 32 0' fill='%23527490'/%3E%3Cpath d='M418 355v-70q0-34 32-34t32 34v70z' fill='%23654833'/%3E%3Cpath d='M70 380c120-35 225-35 345 0 110 30 230 30 415-12v132H70z' fill='%233f6f55' opacity='.65'/%3E%3Ctext x='450' y='448' text-anchor='middle' font-family='Arial, sans-serif' font-size='38' font-weight='700' fill='%23ffffff'%3EKing%27s College, Cambridge%3C/text%3E%3C/svg%3E"
+        },
+        {
+          name: "UCL",
+          qsRank: "9",
+          tier: "top10",
+          city: "London",
+          traits: "综合型伦敦名校，学科覆盖广，国际化程度高，适合希望兼顾研究资源和城市机会的学生。",
+          strongSubjects: "建筑、教育、医学、心理学、法律、经济、计算机、工程。",
+          alevelRange: "A*A*A-ABB",
+          notes: "不同学院差异较大；建筑、法律、医学等方向可能有作品集、笔试或面试要求。",
+          image: "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          name: "King's College London",
+          qsRank: "31",
+          tier: "top100",
+          city: "London",
+          traits: "位于伦敦核心区，医学、法律、人文社科传统强，就业与实习机会丰富。",
+          strongSubjects: "医学、护理、法律、国际关系、心理学、商科、数字人文。",
+          alevelRange: "A*AA-AAB",
+          notes: "医学、法律、心理学等热门方向竞争高，部分专业需要 LNAT、UCAT 或面试。",
+          image: "https://images.unsplash.com/photo-1486299267070-83823f5448dd?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          name: "University of Edinburgh",
+          qsRank: "34",
+          tier: "top100",
+          city: "Edinburgh",
+          traits: "苏格兰旗舰大学，研究实力强，四年制本科选择灵活，城市文化氛围浓厚。",
+          strongSubjects: "人工智能、计算机、医学、兽医、文学、哲学、政治、商科。",
+          alevelRange: "A*AA-ABB",
+          notes: "苏格兰四年制课程前期选择更宽，但热门专业录取要求仍然很高。",
+          image: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 500'%3E%3Crect width='900' height='500' fill='%23b9d0e4'/%3E%3Cpath d='M0 330h900v170H0z' fill='%235b7a68'/%3E%3Cpath d='M0 265c140-60 260-50 390-15 155 42 300 38 510-42v132H0z' fill='%23758f7b'/%3E%3Cpath d='M95 350h710v42H95z' fill='%23533b2b'/%3E%3Cpath d='M145 172h610v178H145z' fill='%23b8885f'/%3E%3Cpath d='M170 140h145v210H170zM585 140h145v210H585z' fill='%23a87552'/%3E%3Cpath d='M145 172h610v25H145z' fill='%23785239'/%3E%3Cpath d='M210 95h72v65h-72zM618 95h72v65h-72z' fill='%238e5f43'/%3E%3Cpath d='M232 55h28v48h-28zM640 55h28v48h-28z' fill='%23513a2b'/%3E%3Cpath d='M350 112h200v238H350z' fill='%23c7996d'/%3E%3Cpath d='M330 112l120-70 120 70z' fill='%23624a37'/%3E%3Cpath d='M372 178h42v78h-42zM429 178h42v78h-42zM486 178h42v78h-42zM208 188h45v76h-45zM646 188h45v76h-45z' fill='%233e5874'/%3E%3Cpath d='M374 178q19-34 38 0M431 178q19-34 38 0M488 178q19-34 38 0M210 188q21-32 42 0M648 188q21-32 42 0' fill='%233e5874'/%3E%3Cpath d='M420 350v-64q0-30 30-30t30 30v64z' fill='%23433229'/%3E%3Cpath d='M690 125l45-90 45 90z' fill='%236f533e'/%3E%3Cpath d='M712 125h46v80h-46z' fill='%23876543'/%3E%3Ctext x='450' y='448' text-anchor='middle' font-family='Arial, sans-serif' font-size='38' font-weight='700' fill='%23ffffff'%3EUniversity of Edinburgh%3C/text%3E%3C/svg%3E"
+        },
+        {
+          name: "University of Manchester",
+          qsRank: "35",
+          tier: "top100",
+          city: "Manchester",
+          traits: "大型研究型大学，学科广、校友网络强，城市产业和文化资源丰富。",
+          strongSubjects: "材料、工程、计算机、商科、经济、生命科学、社会科学。",
+          alevelRange: "A*AA-BBB",
+          notes: "热门工程、计算机和商科要求更高；专业选择跨度大，需逐项核对。",
+          image: "https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          name: "University of Bristol",
+          qsRank: "51",
+          tier: "top100",
+          city: "Bristol",
+          traits: "研究氛围强，工程、社科和生命科学突出，城市年轻、有创新创业气质。",
+          strongSubjects: "工程、航空航天、计算机、法律、心理学、社会政策、生命科学。",
+          alevelRange: "A*AA-ABB",
+          notes: "工程、计算机、法律等专业竞争较强，数学或科学科目要求需提前确认。",
+          image: "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          name: "London School of Economics and Political Science",
+          qsRank: "56",
+          tier: "top100",
+          city: "London",
+          traits: "社科、经济和管理领域高度专精，理论深度与就业声誉突出。",
+          strongSubjects: "经济、金融、管理、会计、国际关系、政治、法律、社会学。",
+          alevelRange: "A*AA-AAA",
+          notes: "经济类高度重视数学，部分课程偏好进阶数学；文书需体现强专业阅读和分析能力。",
+          image: "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          name: "University of Warwick",
+          qsRank: "74",
+          tier: "top100",
+          city: "Coventry",
+          traits: "数学、经济、商科和计算机声誉强，校园型大学，雇主认可度高。",
+          strongSubjects: "数学、统计、经济、商科、计算机、工程、政治与国际研究。",
+          alevelRange: "A*A*A-ABB",
+          notes: "数学、经济、计算机等方向要求高，部分专业强烈偏好进阶数学。",
+          image: "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          name: "University of Birmingham",
+          qsRank: "76",
+          tier: "top100",
+          city: "Birmingham",
+          traits: "红砖大学代表，校园完整，学科覆盖广，工程、医学和商科稳定。",
+          strongSubjects: "医学、牙医、工程、商科、教育、心理学、体育科学。",
+          alevelRange: "AAA-BBB",
+          notes: "医学和牙医竞争高，普通专业可作为强主申或稳妥选择。",
+          image: "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          name: "University of Glasgow",
+          qsRank: "79",
+          tier: "top100",
+          city: "Glasgow",
+          traits: "历史悠久的苏格兰名校，医学、工程、人文社科和生命科学都有较好声誉。",
+          strongSubjects: "医学、兽医、工程、商科、法律、生命科学、艺术史。",
+          alevelRange: "AAA-BBB",
+          notes: "苏格兰本科多为四年制，课程选择相对灵活；医学与兽医需单独准备。",
+          image: "https://images.unsplash.com/photo-1571164303757-6f3574e7e2b4?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          name: "University of Leeds",
+          qsRank: "86",
+          tier: "top100",
+          city: "Leeds",
+          traits: "大型综合大学，学生体验和城市生活便利，传媒、商科和工程方向有优势。",
+          strongSubjects: "传媒、商科、工程、食品科学、环境、社会科学、语言文化。",
+          alevelRange: "AAA-BBB",
+          notes: "传媒和商科申请量较大，部分专业对 GCSE 或数学成绩有要求。",
+          image: "https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          name: "University of Southampton",
+          qsRank: "87",
+          tier: "top100",
+          city: "Southampton",
+          traits: "工程与海洋相关学科突出，科研和产业联系紧密，适合理工方向学生。",
+          strongSubjects: "电子电气工程、航空航天、计算机、海洋科学、声学、医学。",
+          alevelRange: "A*AA-BBB",
+          notes: "工程类通常要求数学和物理；电子电气、航空航天等方向专业性强。",
+          image: "https://images.unsplash.com/photo-1519452575417-564c1401ecc0?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          name: "University of Sheffield",
+          qsRank: "92",
+          tier: "top100",
+          city: "Sheffield",
+          traits: "红砖大学，工程、建筑和社科表现稳定，城市生活成本相对友好。",
+          strongSubjects: "建筑、工程、材料、城市规划、政治、新闻、生命科学。",
+          alevelRange: "AAA-BBB",
+          notes: "建筑通常涉及作品集，工程类关注数学和物理科目匹配。",
+          image: "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          name: "Durham University",
+          qsRank: "94",
+          tier: "top100",
+          city: "Durham",
+          traits: "学院制与传统学术氛围浓厚，文理科均衡，学生社群紧密。",
+          strongSubjects: "法律、英语文学、历史、地理、物理、自然科学、商科。",
+          alevelRange: "A*AA-AAB",
+          notes: "法律等方向竞争高；适合偏好学院生活和传统校园氛围的学生。",
+          image: "https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          name: "University of Nottingham",
+          qsRank: "97",
+          tier: "top100",
+          city: "Nottingham",
+          traits: "校园环境好，综合实力均衡，药学、商科、工程和法律有较强认可度。",
+          strongSubjects: "药学、兽医、商科、工程、法律、教育、生命科学。",
+          alevelRange: "AAA-BBB",
+          notes: "药学、兽医和法律等方向要求较高；适合作为主申或稳妥梯度学校。",
+          image: "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          name: "University of St Andrews",
+          qsRank: "113",
+          tier: "top200",
+          city: "St Andrews",
+          traits: "苏格兰古老大学，小城学术氛围强，本科教学和学生满意度口碑突出。",
+          strongSubjects: "国际关系、哲学、英语文学、心理学、经济、管理、计算机。",
+          alevelRange: "AAA-ABB",
+          notes: "国际关系和人文学科竞争较强；适合偏好小规模学术社区的学生。",
+          image: "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          name: "Newcastle University",
+          qsRank: "137",
+          tier: "top200",
+          city: "Newcastle upon Tyne",
+          traits: "研究型红砖大学，城市友好，医学、建筑、工程和传媒方向较受欢迎。",
+          strongSubjects: "医学、牙医、建筑、工程、传媒、商科、地理。",
+          alevelRange: "AAA-BBB",
+          notes: "医学和牙医需 UCAT 与面试；建筑通常需要作品集。",
+          image: "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          name: "Lancaster University",
+          qsRank: "157",
+          tier: "top200",
+          city: "Lancaster",
+          traits: "学院制校园大学，管理学院、语言学和环境方向表现突出，学习环境安静集中。",
+          strongSubjects: "管理、会计金融、语言学、心理学、环境科学、传媒。",
+          alevelRange: "AAA-BBB",
+          notes: "商科和语言学方向适合成绩稳定、希望校园型体验的学生。",
+          image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          name: "University of York",
+          qsRank: "169",
+          tier: "top200",
+          city: "York",
+          traits: "校园型大学，教学质量稳定，人文社科、计算机和心理学方向有口碑。",
+          strongSubjects: "英语文学、历史、考古、心理学、计算机、政治、教育。",
+          alevelRange: "AAA-BBB",
+          notes: "适合重视学习环境和课程支持的学生；部分理工专业需数学或科学科目。",
+          image: "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          name: "Cardiff University",
+          qsRank: "181",
+          tier: "top200",
+          city: "Cardiff",
+          traits: "威尔士旗舰研究型大学，城市生活便利，新闻传媒、建筑和医学较有特色。",
+          strongSubjects: "新闻传媒、建筑、医学、牙医、心理学、商科、工程。",
+          alevelRange: "AAA-BBB",
+          notes: "传媒和建筑方向有鲜明优势；医学和牙医仍需满足额外筛选要求。",
+          image: "https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          name: "Loughborough University",
+          qsRank: "225",
+          tier: "top300",
+          city: "Loughborough",
+          traits: "体育、工程、设计和商科特色鲜明，实践导向和学生体验评价高。",
+          strongSubjects: "体育科学、设计、工程、建筑环境、商科、传媒。",
+          alevelRange: "AAA-BBB",
+          notes: "体育相关领域非常强；设计类可能涉及作品集或项目材料。",
+          image: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          name: "University of Sussex",
+          qsRank: "278",
+          tier: "top300",
+          city: "Brighton",
+          traits: "靠近 Brighton，国际化与跨学科特色明显，发展研究和社科方向有辨识度。",
+          strongSubjects: "发展研究、国际关系、媒体、心理学、商科、生命科学。",
+          alevelRange: "AAB-BBB",
+          notes: "适合希望城市开放、多元且偏跨学科课程的学生。",
+          image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80"
+        },
+        {
+          name: "Heriot-Watt University",
+          qsRank: "287",
+          tier: "top300",
+          city: "Edinburgh",
+          traits: "理工、商科和应用型课程导向明显，与产业联系紧密，校区国际化。",
+          strongSubjects: "精算、工程、计算机、商科、能源、建筑环境、数学。",
+          alevelRange: "ABB-BBB",
+          notes: "适合目标明确、重视就业和应用技能的理工商科学生。",
+          image: "https://images.unsplash.com/photo-1550439062-609e1531270e?auto=format&fit=crop&w=900&q=80"
+        }
+      ];
+
+      const tierNames = {
+        top10: "QS Top 10",
+        top100: "QS 31-100",
+        top200: "QS 100-200",
+        top300: "QS 200-300"
+      };
+
+      const grid = document.querySelector("#universityGrid");
+      const detail = document.querySelector("#universityDetail");
+      const buttons = document.querySelectorAll(".filter-button");
+      const pageSections = document.querySelectorAll(".page-section");
+      const pageLinks = document.querySelectorAll("[data-page-link]");
+
+      const examGuide = {
+        UCAT: "医学、牙医等临床方向常用的机考，考察认知能力、决策、定量推理和情景判断；通常需在 UCAS 递交前完成报名与考试。",
+        LNAT: "法律本科常用考试，包含选择题阅读理解和议论文写作，用于评估文本理解、逻辑推理和论证表达。",
+        TMUA: "数学密集课程常用考试，重点考察数学推理、问题解决和逻辑应用，常见于计算机、数学、经济等方向。",
+        ESAT: "工程与科学方向常用考试，按模块考察数学、物理、化学、生物等科学基础，常见于工程、自然科学、物理等课程。",
+        TARA: "Oxford 等院校面向部分课程的新型分析推理考试，主要考察抽象推理、批判思维和学术判断能力。",
+        MAT: "Oxford 2026 entry 仍可见的数学类考试，主要面向数学、计算机等课程；2027 entry 起需关注 Oxford 新测试安排。",
+        PAT: "Oxford 2026 entry 仍可见的物理/工程类考试，考察物理和数学应用；2027 entry 起需关注 ESAT 等新安排。",
+        TSA: "Oxford 2026 entry 仍可见的思维能力考试，常与 PPE、心理学、实验心理学等方向相关；2027 entry 起需关注 TARA。",
+        Portfolio: "建筑、艺术设计和部分创意课程常见要求，用于展示调研、概念发展、视觉表达和项目过程。",
+        Interview: "牛剑、医学、牙医、兽医、建筑、艺术设计等方向常见，可能包含学术问题、情景判断、作品讨论或专业动机考察。"
+      };
+
+      const sourceExamRows = [
+        {
+          program: "该校未出现在用户提供的 2026 英国大学附加笔试表中",
+          tests: "本表暂无对应附加笔试记录",
+          season: "2026/2027 申请季仍需以具体课程页面为准。",
+          intro: "网页只展示已从用户 Numbers 文件中匹配到的附加考试信息；医学、法律、建筑、艺术设计等方向仍建议单独核对官网。"
+        }
+      ];
+
+      const defaultExamRows = [
+        {
+          program: "大多数本科课程",
+          tests: "通常无统一入学考试",
+          season: "2026/2027 申请季仍需以具体课程页面为准。",
+          intro: "该校多数课程主要依据 A-Level 预测/最终成绩、科目匹配、个人陈述、推荐信和语言成绩评估。"
+        },
+        {
+          program: "建筑、艺术设计、表演、创意方向",
+          tests: "Portfolio / Interview",
+          season: "如课程页面列明，可能需要作品集、面试或额外任务。",
+          intro: `${examGuide.Portfolio} ${examGuide.Interview}`
+        }
+      ];
+
+      const examProfiles = {
+        "University of Cambridge": [
+          { program: "Engineering / Chemical Engineering and Biotechnology / Natural Sciences / Veterinary Medicine", tests: "ESAT", season: "来自用户提供的《2026英国大学附加笔试_update.numbers》。", intro: examGuide.ESAT },
+          { program: "Computer Science / Economics / Mathematics", tests: "TMUA", season: "表格备注显示 Computer Science、Economics、Mathematics 等方向对应 TMUA；部分学院或方向可能另有 CSAT / STEP 等要求。", intro: examGuide.TMUA },
+          { program: "Law", tests: "LNAT", season: "法律方向对应 LNAT。", intro: examGuide.LNAT },
+          { program: "Medicine", tests: "UCAT", season: "医学方向对应 UCAT。", intro: examGuide.UCAT },
+          { program: "Mathematics", tests: "STEP", season: "表格列出 Mathematics 对应 STEP。", intro: "STEP 是高阶数学考试，常用于评估数学推理、证明和复杂问题解决能力。"}
+        ],
+        "University of Oxford": [
+          { program: "Biomedical Sciences / Engineering Science / Physics / Physics and Philosophy", tests: "ESAT", season: "来自用户提供的《2026英国大学附加笔试_update.numbers》。", intro: examGuide.ESAT },
+          { program: "Computer Science / Computer Science and Philosophy / Mathematics / Mathematics and Computer Science / Mathematics and Philosophy / Mathematics and Statistics", tests: "TMUA", season: "表格列出以上数学与计算机相关方向对应 TMUA。", intro: examGuide.TMUA },
+          { program: "Economics and Management / History and Politics / Human Sciences / PPE / Psychology / Philosophy and Linguistics 等", tests: "TARA", season: "表格列出以上人文社科与心理相关方向对应 TARA。", intro: examGuide.TARA },
+          { program: "Medicine", tests: "UCAT", season: "医学方向对应 UCAT。", intro: examGuide.UCAT },
+          { program: "Law / Law with Law Studies in Europe", tests: "LNAT", season: "法律方向对应 LNAT。", intro: examGuide.LNAT }
+        ],
+        "Imperial College London": [
+          { program: "Aeronautics / Chemical Engineering / Civil and Environmental Engineering / Design Engineering / Electrical and Electronic Engineering / Life Sciences / Physics", tests: "ESAT", season: "来自用户提供的《2026英国大学附加笔试_update.numbers》。", intro: examGuide.ESAT },
+          { program: "Computing / Mathematics and Computer Science / Economics, Finance and Data Science / Mathematics 相关方向", tests: "TMUA", season: "表格列出以上计算机、数学和数据金融方向对应 TMUA。", intro: examGuide.TMUA },
+          { program: "Medicine", tests: "UCAT", season: "医学方向对应 UCAT。", intro: examGuide.UCAT }
+        ],
+        "UCL": [
+          { program: "Computer Science / Computer Science and Mathematics / Robotics and Artificial Intelligence", tests: "TARA", season: "来自用户提供的《2026英国大学附加笔试_update.numbers》。", intro: examGuide.TARA },
+          { program: "Economics", tests: "TMUA", season: "经济方向对应 TMUA。", intro: examGuide.TMUA },
+          { program: "Electrical and Electronic Engineering", tests: "ESAT", season: "电子电气工程方向对应 ESAT。", intro: examGuide.ESAT },
+          { program: "Medicine", tests: "UCAT", season: "医学方向对应 UCAT。", intro: examGuide.UCAT },
+          { program: "Law", tests: "LNAT", season: "法律方向对应 LNAT。", intro: examGuide.LNAT }
+        ],
+        "London School of Economics and Political Science": [
+          { program: "Economics / Econometrics and Mathematical Economics", tests: "TMUA", season: "来自用户提供的《2026英国大学附加笔试_update.numbers》。", intro: examGuide.TMUA },
+          { program: "Mathematics and Economics / Financial Mathematics and Statistics / Mathematics with Data Science / Mathematics, Statistics and Business / Actuarial Science", tests: "Recommended TMUA", season: "表格标注为 Recommended TMUA，代表建议参加或可作为竞争力证明，具体以课程页为准。", intro: examGuide.TMUA },
+          { program: "Law", tests: "LNAT", season: "法律方向对应 LNAT。", intro: examGuide.LNAT }
+        ],
+        "University of Edinburgh": [
+          { program: "Medicine", tests: "UCAT", season: "来自用户提供的《2026英国大学附加笔试_update.numbers》。", intro: examGuide.UCAT }
+        ],
+        "University of Manchester": [
+          { program: "Medicine / Dentistry", tests: "UCAT", season: "来自用户提供的《2026英国大学附加笔试_update.numbers》。", intro: examGuide.UCAT }
+        ],
+        "King's College London": [
+          { program: "Dentistry / Medicine", tests: "UCAT", season: "来自用户提供的《2026英国大学附加笔试_update.numbers》。", intro: examGuide.UCAT },
+          { program: "Dental Therapy and Hygiene", tests: "Casper", season: "表格列出 Dental Therapy and Hygiene 对应 Casper。", intro: "Casper 是情景判断类在线测评，用于评估沟通、职业判断、同理心和伦理决策等非学术能力。" },
+          { program: "Law / Politics, Philosophy and Law", tests: "LNAT", season: "法律相关方向对应 LNAT。", intro: examGuide.LNAT }
+        ],
+        "University of Bristol": [
+          { program: "Medicine / Dentistry", tests: "UCAT", season: "来自用户提供的《2026英国大学附加笔试_update.numbers》。", intro: examGuide.UCAT },
+          { program: "Law", tests: "LNAT", season: "法律方向对应 LNAT。", intro: examGuide.LNAT }
+        ],
+        "University of Warwick": [
+          { program: "Computer Science / Computer Science with Business Studies / Mathematics 相关方向", tests: "TMUA", season: "来自用户提供的《2026英国大学附加笔试_update.numbers》。", intro: examGuide.TMUA },
+          { program: "Economics / Economics, Politics and International Studies / Economics and Management / MORSE 等", tests: "Recommended TMUA", season: "表格标注为 Recommended TMUA，具体是否必须以课程页为准。", intro: examGuide.TMUA }
+        ],
+        "University of Leeds": [
+          { program: "Medicine / Dental Surgery / Medicine and Surgery", tests: "UCAT", season: "来自用户提供的《2026英国大学附加笔试_update.numbers》。", intro: examGuide.UCAT }
+        ],
+        "University of Glasgow": [
+          { program: "Medicine / Dentistry", tests: "UCAT", season: "来自用户提供的《2026英国大学附加笔试_update.numbers》。", intro: examGuide.UCAT },
+          { program: "Law", tests: "LNAT", season: "法律方向对应 LNAT。", intro: examGuide.LNAT }
+        ],
+        "Durham University": [
+          { program: "Law", tests: "LNAT", season: "来自用户提供的《2026英国大学附加笔试_update.numbers》。", intro: examGuide.LNAT }
+        ],
+        "University of Southampton": [
+          { program: "Medicine", tests: "UCAT", season: "来自用户提供的《2026英国大学附加笔试_update.numbers》。", intro: examGuide.UCAT }
+        ],
+        "University of Birmingham": [
+          { program: "Medicine", tests: "UCAT", season: "来自用户提供的《2026英国大学附加笔试_update.numbers》。", intro: examGuide.UCAT }
+        ],
+        "University of St Andrews": [
+          { program: "Medicine", tests: "UCAT", season: "来自用户提供的《2026英国大学附加笔试_update.numbers》。", intro: examGuide.UCAT },
+          { program: "Law", tests: "LNAT", season: "法律方向对应 LNAT。", intro: examGuide.LNAT }
+        ],
+        "University of Nottingham": [
+          { program: "Medicine", tests: "UCAT", season: "来自用户提供的《2026英国大学附加笔试_update.numbers》。", intro: examGuide.UCAT }
+        ]
+      };
+
+      function cardTemplate(university) {
+        const index = universities.indexOf(university);
+        const highCompetition = /Medicine|Oxford|Cambridge|Imperial|LSE|UCL|King|Warwick|医学|法律|经济|计算机/.test(
+          `${university.name}${university.strongSubjects}${university.notes}`
+        );
+
+        return `
+          <article class="uni-card" data-tier="${university.tier}">
+            <div class="uni-image">
+              <img src="${university.image}" alt="${university.name} 相关校园或城市配图" loading="lazy">
+              <span class="rank-pill">QS 2026 #${university.qsRank}</span>
+            </div>
+            <div class="uni-body">
+              <div class="uni-meta">
+                <span class="tag top">${tierNames[university.tier]}</span>
+                <span class="tag">${university.city}</span>
+                ${highCompetition ? '<span class="tag alert">热门专业需额外准备</span>' : ""}
+              </div>
+              <h3>${university.name}</h3>
+              <p>${university.traits}</p>
+              <button class="card-action" type="button" data-detail-index="${index}">院校详情</button>
+            </div>
+          </article>
+        `;
+      }
+
+      function examRowsTemplate(rows) {
+        return rows.map((row) => `
+          <tr>
+            <td><strong>${row.program}</strong></td>
+            <td>${row.tests}</td>
+            <td>${row.season}</td>
+            <td>${row.intro}</td>
+          </tr>
+        `).join("");
+      }
+
+      function renderDetail(index) {
+        const university = universities[index];
+        if (!university) return;
+
+        const rows = examProfiles[university.name] || sourceExamRows;
+        detail.hidden = false;
+        detail.innerHTML = `
+          <div class="detail-hero">
+            <img src="${university.image}" alt="${university.name} 详情页配图">
+            <div class="detail-intro">
+              <div class="uni-meta">
+                <span class="tag top">${tierNames[university.tier]}</span>
+                <span class="tag">${university.city}</span>
+                <span class="tag">QS 2026 #${university.qsRank}</span>
+              </div>
+              <h3>${university.name}</h3>
+              <p>${university.traits}</p>
+              <div class="detail-actions">
+                <button class="ghost-button" type="button" id="backToList">返回大学清单</button>
+                <button class="ghost-button" type="button" data-jump-page="strategy">查看申请建议</button>
+              </div>
+            </div>
+          </div>
+          <div class="detail-content">
+            <div class="detail-grid">
+              <article class="detail-card">
+                <h4>优势专业</h4>
+                <p>${university.strongSubjects}</p>
+              </article>
+              <article class="detail-card">
+                <h4>典型 A-Level 要求</h4>
+                <p>${university.alevelRange}。热门专业、指定科目和语言要求会按课程变化，顶尖层级通常更常见 A* 或进阶数学要求。</p>
+              </article>
+              <article class="detail-card">
+                <h4>申请提示</h4>
+                <p>${university.notes}</p>
+              </article>
+            </div>
+            <div class="exam-block">
+              <h4>2026/2027 申请季入学考试与附加要求</h4>
+              <p>下表按该校常见高竞争项目整理。不同课程、学院和入学年份可能调整，提交申请前必须再次核对目标专业官网。</p>
+              <table class="exam-table">
+                <thead>
+                  <tr>
+                    <th>具体项目 / 专业方向</th>
+                    <th>常见考试或材料</th>
+                    <th>2026/2027 备注</th>
+                    <th>考试介绍</th>
+                  </tr>
+                </thead>
+                <tbody>${examRowsTemplate(rows)}</tbody>
+              </table>
+              <div class="mini-note">层级差异提示：QS Top 10 与高竞争名校更常把入学考试、面试和指定 A-Level 科目作为强筛选；QS 100-300 院校多数课程不设统一笔试，但医学、牙医、法律、建筑、艺术设计等专业仍可能有 UCAT、LNAT、作品集或面试。</div>
+            </div>
+          </div>
+        `;
+
+        detail.scrollIntoView({ behavior: "smooth", block: "start" });
+        document.querySelector("#backToList").addEventListener("click", () => {
+          detail.hidden = true;
+          document.querySelector("#universities").scrollIntoView({ behavior: "smooth", block: "start" });
+        });
+
+        document.querySelector("[data-jump-page='strategy']").addEventListener("click", () => {
+          showPage("strategy");
+        });
+      }
+
+      function renderUniversities(filter = "all") {
+        const items = filter === "all" ? universities : universities.filter((university) => university.tier === filter);
+        grid.innerHTML = items.map(cardTemplate).join("");
+        detail.hidden = true;
+      }
+
+      buttons.forEach((button) => {
+        button.addEventListener("click", () => {
+          buttons.forEach((item) => item.classList.remove("active"));
+          button.classList.add("active");
+          renderUniversities(button.dataset.filter);
+        });
+      });
+
+      function showPage(pageId) {
+        pageSections.forEach((section) => {
+          section.hidden = section.id !== pageId;
+        });
+
+        pageLinks.forEach((link) => {
+          link.classList.toggle("active", link.dataset.pageLink === pageId);
+        });
+
+        detail.hidden = true;
+        const target = document.querySelector(`#${pageId}`);
+        if (target) {
+          target.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+      }
+
+      pageLinks.forEach((link) => {
+        link.addEventListener("click", (event) => {
+          event.preventDefault();
+          showPage(link.dataset.pageLink);
+        });
+      });
+
+      grid.addEventListener("click", (event) => {
+        const button = event.target.closest("[data-detail-index]");
+        if (!button) return;
+        renderDetail(Number(button.dataset.detailIndex));
+      });
+
+      renderUniversities();
+      showPage("overview");
+    </script>
+  </body>
+</html>
